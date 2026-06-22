@@ -1,6 +1,6 @@
 # Virtual Piano (Виртуальное пианино)
 
-![ Demonstration of the program's operation. Демонстрация работы программы](images/piano_demo.gif)
+![ Demonstration of the program's operation. Демонстрация работы программы](images/piano.gif)
 
 ---
 
