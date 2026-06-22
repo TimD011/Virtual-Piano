@@ -105,24 +105,24 @@ If you get **errors about missing libraries**, open your command line and type:
 
 ### WHITE KEYS
 
-**Piano notes and their corresponding keyboard keys:**
+Piano notes and their corresponding keyboard keys:
 
-- **C** →  **A**
-- **D** →  **S**
-- **E** →  **D**
-- **F** →  **F**
-- **G**  →  **G**
-- **A** →  **H**
-- **B** →  **J**
-- **C2** (second octave C) →  **K**
+- **C** (Do) →  **A**
+- **D** (Re) →  **S**
+- **E** (Mi) →  **D**
+- **F** (Fa) →  **F**
+- **G** (Sol) →  **G**
+- **A** (La) →  **H**
+- **B** (Si) →  **J**
+- **C2** (second octave Do) →  **K**
 
 ### BLACK KEYS
 
-- **C#** →  **W**
-- **D#** →  **E**
-- **F#** →  **T**
-- **G#** →  **Y**
-- **A#** →  **U**
+- **C#** (Do sharp) →  **W**
+- **D#** (Re sharp) →  **E**
+- **F#** (Fa sharp) →  **T**
+- **G#** (Sol sharp) →  **Y**
+- **A#** (La sharp) →  **U**
 
 ## SUPPORT
 If you have any questions or suggestions, write to: `russkiikvas000@gmail.com`
