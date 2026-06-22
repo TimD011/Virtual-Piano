@@ -1,5 +1,9 @@
 # Virtual Piano (Виртуальное пианино)
 
+![Демонстрация работы программы  | Demonstration of the program's operation](images/piano_demo.gif)
+
+---
+
 ## [RU]
 
 **Автор:** TimD011
@@ -12,7 +16,7 @@
 
 ## ОПИСАНИЕ
 
-Это виртуальное пианино, написанное на Python с использованием библиотек `Tkinter, Pygame и Pillow`
+git init
 Оно поддерживает **8 белых** и **5 чёрных** клавиш, воспроизводит звуки и имеет удобную панель управления со справкой
 
 ## ЗАПУСК И РАБОТА С КОДОМ
@@ -128,3 +132,5 @@ Piano notes and their corresponding keyboard keys:
 If you have any questions or suggestions, write to: `russkiikvas000@gmail.com`
 
 Thank you for using the program!
+
+---
