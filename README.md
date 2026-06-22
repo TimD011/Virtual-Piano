@@ -1,6 +1,6 @@
 # Virtual Piano (Виртуальное пианино)
 
-![Демонстрация работы программы  | Demonstration of the program's operation](images/piano_demo.gif)
+![ Demonstration of the program's operation. Демонстрация работы программы](images/piano_demo.gif)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## ОПИСАНИЕ
 
-git init
+
 Оно поддерживает **8 белых** и **5 чёрных** клавиш, воспроизводит звуки и имеет удобную панель управления со справкой
 
 ## ЗАПУСК И РАБОТА С КОДОМ
