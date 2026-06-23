@@ -16,6 +16,10 @@
 
 ## ОПИСАНИЕ
 
+[![Watch the demo](images/piano.gif)](https://youtu.be/wt-LuUjsPX8)
+
+*Click the GIF above to watch the full demo video with sound on YouTube.*
+
 
 Оно поддерживает **8 белых** и **5 чёрных** клавиш, воспроизводит звуки и имеет удобную панель управления со справкой
 
@@ -65,7 +69,7 @@
 
 
 ## ПОДДЕРЖКА
-Если у вас есть вопросы или предложения, пишите на `russkiikvas000@gmail.com`
+Если у вас есть вопросы или предложения, пишите на `timd011github@gmail.com`
 
 Спасибо за использование программы!
 
@@ -129,7 +133,7 @@ Piano notes and their corresponding keyboard keys:
 - **A#** (La sharp) →  **U**
 
 ## SUPPORT
-If you have any questions or suggestions, write to: `russkiikvas000@gmail.com`
+If you have any questions or suggestions, write to: `timd011github@gmail.com`
 
 Thank you for using the program!
 
