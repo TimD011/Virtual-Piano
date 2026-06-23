@@ -2,6 +2,10 @@
 
 ![ Demonstration of the program's operation. Демонстрация работы программы](images/piano.gif)
 
+[▶ Watch the full demo with sound](https://youtu.be/wt-LuUjsPX8)
+
+[▶ Посмотреть полное видео со звуком на YouTube](https://youtu.be/wt-LuUjsPX8)
+
 ---
 
 ## [RU]
@@ -15,10 +19,6 @@
 **Языки пользовательского интерфейса:** английский, русский
 
 ## ОПИСАНИЕ
-
-[![Watch the demo](images/piano.gif)](https://youtu.be/wt-LuUjsPX8)
-
-*Click the GIF above to watch the full demo video with sound on YouTube.*
 
 
 Оно поддерживает **8 белых** и **5 чёрных** клавиш, воспроизводит звуки и имеет удобную панель управления со справкой
