@@ -8,7 +8,66 @@
 
 ---
 
-## [RU]
+## [EN]
+
+**Author:** TimD011
+
+**Version:** 1.0
+
+**Programming language:** Python 3
+
+**Interface languages:** English, Russian
+
+## DESCRIPTION
+
+This is a virtual piano written in Python using the `Tkinter`, `Pygame`, and `Pillow` libraries.  
+It supports **8 white** and **5 black** keys, plays sounds, and features a convenient control panel with a help guide.
+
+## LAUNCH AND CODE USAGE
+
+### LAUNCH
+
+> IMPORTANT! TURN ON THE ENGLISH KEYBOARD LAYOUT!
+
+1. Run the **piano.exe** file.  
+2. The program is ready to use.
+
+### WORKING WITH THE SOURCE CODE
+
+To work with the code itself, you will need `Python 3.13` (or higher) and the required libraries installed.
+
+1. Make sure you have `Python` installed.
+2. Open the `script` folder.
+3. Double-click the `piano.py` file (or open it in your IDE and press "Run").
+
+If you get **errors about missing libraries**, open your command line and type:
+
+`pip install pygame pillow`
+
+### WHITE KEYS
+
+Piano notes and their corresponding keyboard keys:
+
+- **C** (Do) →  **A**
+- **D** (Re) →  **S**
+- **E** (Mi) →  **D**
+- **F** (Fa) →  **F**
+- **G** (Sol) →  **G**
+- **A** (La) →  **H**
+- **B** (Si) →  **J**
+- **C2** (second octave Do) →  **K**
+
+### BLACK KEYS
+
+- **C#** (Do sharp) →  **W**
+- **D#** (Re sharp) →  **E**
+- **F#** (Fa sharp) →  **T**
+- **G#** (Sol sharp) →  **Y**
+- **A#** (La sharp) →  **U**
+
+  ---
+
+  ## [RU]
 
 **Автор:** TimD011
 
@@ -73,64 +132,6 @@
 
 Спасибо за использование программы!
 
----
-
-## [EN]
-
-**Author:** TimD011
-
-**Version:** 1.0
-
-**Programming language:** Python 3
-
-**Interface languages:** English, Russian
-
-## DESCRIPTION
-
-This is a virtual piano written in Python using the `Tkinter`, `Pygame`, and `Pillow` libraries.  
-It supports **8 white** and **5 black** keys, plays sounds, and features a convenient control panel with a help guide.
-
-## LAUNCH AND CODE USAGE
-
-### LAUNCH
-
-> IMPORTANT! TURN ON THE ENGLISH KEYBOARD LAYOUT!
-
-1. Run the **piano.exe** file.  
-2. The program is ready to use.
-
-### WORKING WITH THE SOURCE CODE
-
-To work with the code itself, you will need `Python 3.13` (or higher) and the required libraries installed.
-
-1. Make sure you have `Python` installed.
-2. Open the `script` folder.
-3. Double-click the `piano.py` file (or open it in your IDE and press "Run").
-
-If you get **errors about missing libraries**, open your command line and type:
-
-`pip install pygame pillow`
-
-### WHITE KEYS
-
-Piano notes and their corresponding keyboard keys:
-
-- **C** (Do) →  **A**
-- **D** (Re) →  **S**
-- **E** (Mi) →  **D**
-- **F** (Fa) →  **F**
-- **G** (Sol) →  **G**
-- **A** (La) →  **H**
-- **B** (Si) →  **J**
-- **C2** (second octave Do) →  **K**
-
-### BLACK KEYS
-
-- **C#** (Do sharp) →  **W**
-- **D#** (Re sharp) →  **E**
-- **F#** (Fa sharp) →  **T**
-- **G#** (Sol sharp) →  **Y**
-- **A#** (La sharp) →  **U**
 
 ## SUPPORT
 If you have any questions or suggestions, write to: `timd011github@gmail.com`
