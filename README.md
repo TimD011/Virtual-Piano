@@ -79,7 +79,6 @@ Piano notes and their corresponding keyboard keys:
 
 ## ОПИСАНИЕ
 
-
 Оно поддерживает **8 белых** и **5 чёрных** клавиш, воспроизводит звуки и имеет удобную панель управления со справкой
 
 ## ЗАПУСК И РАБОТА С КОДОМ
@@ -131,11 +130,3 @@ Piano notes and their corresponding keyboard keys:
 Если у вас есть вопросы или предложения, пишите на `timd011github@gmail.com`
 
 Спасибо за использование программы!
-
-
-## SUPPORT
-If you have any questions or suggestions, write to: `timd011github@gmail.com`
-
-Thank you for using the program!
-
----
